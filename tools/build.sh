@@ -2,7 +2,7 @@
 # Builds extension/edge, extension/firefox and release/*.zip from extension/src
 set -euo pipefail
 cd "$(dirname "$0")/.."
-rm -rf extension/edge extension/firefox release/*.zip
+rm -rf extension/edge extension/firefox release/keyboard-aksara-jawa-*.zip
 mkdir -p release
 for t in edge firefox; do
   mkdir -p extension/$t
