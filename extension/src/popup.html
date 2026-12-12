@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Keyboard Aksara Jawa</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header class="top">
+    <h1><span class="mark" aria-hidden="true">ꦲ</span> Keyboard Aksara Jawa</h1>
+    <p class="sub">Ketuk tombol untuk menyusun Aksara Jawa, lalu salin.</p>
+  </header>
+
+  <label class="sr" for="teks">Teks Aksara Jawa</label>
+  <textarea id="teks" class="teks" rows="3" spellcheck="false" placeholder="Ketuk tombol di bawah… ꦲꦤꦕꦫꦏ" lang="jv"></textarea>
+
+  <div class="bar">
+    <button id="salin" class="btn primary" type="button">Salin</button>
+    <button id="hapus" class="btn" type="button" title="Hapus satu karakter">⌫ Hapus</button>
+    <button id="spasi" class="btn" type="button">Spasi</button>
+    <button id="baris" class="btn" type="button" title="Baris baru">↵</button>
+    <button id="bersih" class="btn ghost" type="button">Bersihkan</button>
+  </div>
+
+  <div class="mode">
+    <button id="pasangan" class="btn toggle" type="button" aria-pressed="false" title="Aktifkan, lalu ketuk aksara untuk membuat pasangan (ꦲ + ꧀ + aksara)">Pasangan: mati</button>
+    <span id="info" class="info" role="status" aria-live="polite"></span>
+  </div>
+
+  <nav id="tabs" class="tabs" role="tablist" aria-label="Kelompok tombol"></nav>
+  <section id="grid" class="grid" role="tabpanel"></section>
+
+  <p class="note">Hasil berupa teks Unicode (U+A980–U+A9DF). Jika aksara tampil sebagai kotak, pasang font Aksara Jawa pada perangkat tujuan. Hasil sebaiknya diperiksa kembali.</p>
+  <script src="keys.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

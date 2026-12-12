@@ -1,0 +1,118 @@
+{
+  "manifest_version": 3,
+  "name": "Batik",
+  "version": "1.0.0",
+  "description": "Tema bernuansa batik: cokelat soga dengan emas dan pola kawung yang tenang untuk jendela dan tab baru.",
+  "theme": {
+    "images": {
+      "theme_frame": "images/theme_frame.png",
+      "theme_frame_inactive": "images/theme_frame_inactive.png",
+      "theme_toolbar": "images/theme_toolbar.png",
+      "theme_tab_background": "images/theme_tab_background.png",
+      "theme_ntp_background": "images/theme_ntp_background.png"
+    },
+    "colors": {
+      "frame": [
+        59,
+        35,
+        20
+      ],
+      "frame_inactive": [
+        75,
+        55,
+        40
+      ],
+      "toolbar": [
+        251,
+        243,
+        226
+      ],
+      "tab_text": [
+        43,
+        26,
+        14
+      ],
+      "tab_background_text": [
+        245,
+        226,
+        180
+      ],
+      "bookmark_text": [
+        43,
+        26,
+        14
+      ],
+      "ntp_background": [
+        43,
+        26,
+        14
+      ],
+      "ntp_text": [
+        245,
+        226,
+        180
+      ],
+      "ntp_link": [
+        232,
+        193,
+        104
+      ],
+      "ntp_header": [
+        43,
+        26,
+        14
+      ],
+      "ntp_section": [
+        59,
+        35,
+        20
+      ],
+      "button_background": [
+        232,
+        193,
+        104
+      ],
+      "toolbar_button_icon": [
+        107,
+        66,
+        38
+      ],
+      "omnibox_background": [
+        255,
+        250,
+        240
+      ],
+      "omnibox_text": [
+        43,
+        26,
+        14
+      ]
+    },
+    "tints": {
+      "buttons": [
+        -1,
+        -1,
+        -1
+      ],
+      "frame": [
+        -1,
+        -1,
+        -1
+      ],
+      "frame_inactive": [
+        -1,
+        -1,
+        -1
+      ],
+      "background_tab": [
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "properties": {
+      "ntp_background_alignment": "center",
+      "ntp_background_repeat": "no-repeat"
+    }
+  }
+}
