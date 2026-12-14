@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Keyboard Aksara Jawa: papan tombol virtual Aksara Jawa online</title>
+  <meta name="description" content="Papan tombol virtual Aksara Jawa (Unicode U+A980–U+A9DF) berbahasa Indonesia. Ketuk tombol, atau ketik Latin lalu alihkan, kemudian salin.">
+  <link rel="icon" href="favicon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <h1><span class="mark" aria-hidden="true">ꦲ</span> Keyboard Aksara Jawa</h1>
+    <p class="sub">Ketuk tombol untuk menyusun Aksara Jawa, lalu salin.</p>
+  </header>
+
+  <label class="sr" for="teks">Teks Aksara Jawa</label>
+  <textarea id="teks" class="teks" rows="3" spellcheck="false" placeholder="Ketuk tombol di bawah… ꦲꦤꦕꦫꦏ" lang="jv"></textarea>
+
+  <div class="bar">
+    <button id="salin" class="btn primary" type="button">Salin</button>
+    <button id="hapus" class="btn" type="button" title="Hapus satu karakter">⌫ Hapus</button>
+    <button id="spasi" class="btn" type="button">Spasi</button>
+    <button id="baris" class="btn" type="button" title="Baris baru">↵</button>
+    <button id="bersih" class="btn ghost" type="button">Bersihkan</button>
+  </div>
+
+  <div class="mode">
+    <button id="pasangan" class="btn toggle" type="button" aria-pressed="false" title="Aktifkan, lalu ketuk aksara untuk membuat pasangan (ꦲ + ꧀ + aksara)">Pasangan: mati</button>
+    <span id="info" class="info" role="status" aria-live="polite"></span>
+  </div>
+
+  <nav id="tabs" class="tabs" role="tablist" aria-label="Kelompok tombol"></nav>
+  <section id="grid" class="grid" role="tabpanel"></section>
+
+  <div class="latin">
+    <label for="latin">Atau ketik Latin lalu alihkan</label>
+    <div class="row">
+      <input id="latin" type="text" autocomplete="off" spellcheck="false" placeholder="mis. matur nuwun">
+      <button id="alihkan" class="btn" type="button">Alihkan ke aksara</button>
+    </div>
+    <div class="opt">
+      <label><input id="o-murda" type="checkbox"> murda untuk huruf kapital</label>
+      <label><input id="o-swara" type="checkbox"> swara untuk vokal awal kata</label>
+    </div>
+  </div>
+
+  <p class="note">Hasil berupa teks Unicode (U+A980–U+A9DF). Jika aksara tampil sebagai kotak, pasang font Aksara Jawa pada perangkat tujuan. Hasil sebaiknya diperiksa kembali.</p>
+  <footer class="foot">Papan tombol ini bagian dari <a href="https://alihaksarajawa.id/blog/keyboard-aksara-jawa/">Keyboard Aksara Jawa</a> oleh Alih Aksara Jawa. Font: Noto Sans Javanese (SIL OFL 1.1). Semua berjalan di peramban Anda; tidak ada data yang dikirim.</footer>
+  <script src="keys.js"></script>
+  <script src="alih.js"></script>
+  <script src="keyboard.js"></script>
+  <script>
+  (function () {
+    var area = document.getElementById("teks");
+    document.getElementById("alihkan").addEventListener("click", function () {
+      var t = document.getElementById("latin").value;
+      if (!t) return;
+      var j = window.AlihAksara.keAksara(t, { murda: document.getElementById("o-murda").checked, swara: document.getElementById("o-swara").checked });
+      area.value += (area.value && !/\s$/.test(area.value) ? " " : "") + j;
+      area.dispatchEvent(new Event("input"));
+    });
+    document.getElementById("latin").addEventListener("keydown", function (e) { if (e.key === "Enter") document.getElementById("alihkan").click(); });
+  })();
+  </script>
+</body>
+</html>

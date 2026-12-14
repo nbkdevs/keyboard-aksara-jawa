@@ -1,6 +1,17 @@
-# keyboard-aksara-jawa
+# Keyboard Aksara Jawa
 
-Papan tombol virtual Aksara Jawa (Unicode U+A980–U+A9DF) sebagai ekstensi popup MV3 (Edge/Chrome dan Firefox) serta tema Chrome "Batik". Offline, tanpa izin, tanpa pelacakan. Penulis: Alih Aksara Jawa. Lisensi MIT; font Noto Sans Javanese: SIL OFL 1.1 (`extension/src/fonts/OFL.txt`).
+Papan tombol virtual **Aksara Jawa** (Unicode U+A980–U+A9DF) berbahasa Indonesia: ketuk tombol untuk menyusun teks, lalu salin. Tersedia sebagai ekstensi peramban, situs statis (web), Space Hugging Face, dan image Docker. Offline, tanpa izin khusus, tanpa pelacakan.
+
+Panduan pemakaian dan penjelasan tiap tombol ada di halaman [Keyboard Aksara Jawa](https://alihaksarajawa.id/blog/keyboard-aksara-jawa/) milik Alih Aksara Jawa.
+
+## Bentuk yang tersedia
+| Bentuk | Lokasi |
+|---|---|
+| Web statis (juga alihkan Latin ke aksara) | folder `web/`, buka `web/index.html` atau jalankan server statis apa pun |
+| Space Hugging Face | https://huggingface.co/spaces/iamnazzal/keyboard-aksara-jawa |
+| Image Docker (`amd64`, `arm64`) | `docker run --rm -p 8080:8080 iamnazzal/keyboard-aksara-jawa` |
+| Ekstensi Edge/Chrome dan Firefox | folder `extension/`, paket zip di `release/` |
+| Tema Chrome "Batik" | folder `theme/batik/` |
 
 ## Struktur
 - `extension/src/` sumber popup (`popup.html/css/js`, `keys.js`, `fonts/`, `icons/`); `extension/manifest.{edge,firefox}.json`
@@ -8,5 +19,7 @@ Papan tombol virtual Aksara Jawa (Unicode U+A980–U+A9DF) sebagai ekstensi popu
 - `tools/test.mjs` (tes unit), `tools/ui-test.mjs` (Chrome headless), `tools/theme-test.mjs`
 - `theme/batik/` tema Chrome; `tools/make_theme.py`, `tools/make_icons.py`, `tools/make_store.mjs` (grafis toko)
 - `store/` grafis dan teks listing
+- `web/` versi web statis; `space/` isi Space Hugging Face; `Dockerfile` dan `docker/` untuk image
+- `tools/web-test.mjs` tes peramban versi web
 
 Pengujian membutuhkan Chrome dan `puppeteer-core` (`/workspace/softrank/fontedeletra/_tools/node_modules`).

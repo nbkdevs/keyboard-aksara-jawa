@@ -1,0 +1,42 @@
+// Tes peramban headless untuk versi web (web/index.html). Butuh Chrome dan puppeteer-core.
+import { createRequire } from 'node:module';
+const puppeteer = createRequire('/workspace/softrank/fontedeletra/_tools/')('puppeteer-core');
+import http from 'node:http'; import fs from 'node:fs'; import path from 'node:path';
+const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..', 'web');
+const types = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.ttf': 'font/ttf', '.png': 'image/png' };
+const srv = http.createServer((q, r) => {
+  const f = path.join(root, q.url === '/' ? 'index.html' : q.url.split('?')[0]);
+  if (!f.startsWith(root) || !fs.existsSync(f)) { r.writeHead(404); return r.end(); }
+  r.writeHead(200, { 'content-type': types[path.extname(f)] || 'application/octet-stream' }); fs.createReadStream(f).pipe(r);
+}).listen(0);
+const port = srv.address().port;
+const browser = await puppeteer.launch({ executablePath: '/usr/bin/google-chrome', headless: true, args: ['--no-sandbox', '--lang=id'] });
+const page = await browser.newPage();
+const errors = [], reqs = [];
+page.on('pageerror', e => errors.push(String(e))); page.on('console', m => { if (m.type() === 'error') errors.push(m.text()); });
+page.on('request', r => reqs.push(r.url()));
+await page.setViewport({ width: 900, height: 800 });
+await page.goto(`http://localhost:${port}/`);
+let bad = 0; const ok = (n, c) => { console.log((c ? 'ok   ' : 'FAIL ') + n); if (!c) { bad++; process.exitCode = 1; } };
+const val = () => page.$eval('#teks', e => e.value);
+ok('20 tombol aksara', (await page.$$('.key')).length === 20);
+await page.evaluate(() => document.querySelectorAll('.key')[0].click());
+ok('tombol ha menyisipkan ꦲ', (await val()) === 'ꦲ');
+await page.type('#latin', 'matur nuwun'); await page.click('#alihkan');
+ok('alihkan Latin ke aksara', (await val()) === 'ꦲ ꦩꦠꦸꦂ ꦤꦸꦮꦸꦤ꧀' || (await val()) === 'ꦲꦩꦠꦸꦂ ꦤꦸꦮꦸꦤ꧀' || (await val()).endsWith('ꦩꦠꦸꦂ ꦤꦸꦮꦸꦤ꧀'));
+await page.click('#bersih'); ok('bersihkan', (await val()) === '');
+await page.$eval('#o-murda', e => e.click()); await page.$eval('#latin', e => { e.value = 'Surabaya'; }); await page.click('#alihkan');
+ok('murda aktif', (await val()).codePointAt(0) === 0xA9AF);
+ok('tanpa permintaan jaringan eksternal', reqs.every(u => u.startsWith(`http://localhost:${port}/`)));
+ok('tanpa galat konsol', errors.length === 0);
+const fontOk = await page.evaluate(async () => { await document.fonts.ready; return document.fonts.check('26px AksaraJawa', '\uA9B2'); });
+ok('font bawaan termuat', fontOk);
+await page.$eval('#bersih', e => e.click());
+await page.evaluate(() => { document.getElementById('teks').value = 'ꦲꦤꦕꦫꦏ'; });
+await page.screenshot({ path: path.join(root, '..', 'store', 'web-desktop.png') });
+await page.setViewport({ width: 390, height: 844, deviceScaleFactor: 2 });
+await page.screenshot({ path: path.join(root, '..', 'store', 'web-mobile.png') });
+const ov = await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth);
+ok('tanpa scroll horizontal di 390px', ov);
+console.log('errors:', errors);
+await browser.close(); srv.close();
