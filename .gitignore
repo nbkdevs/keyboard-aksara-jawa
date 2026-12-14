@@ -1,3 +1,5 @@
 store/raw/
 extension/edge/
 extension/firefox/
+release/*.apk
+release/*.aab

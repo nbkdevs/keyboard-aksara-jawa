@@ -1,0 +1,61 @@
+{
+  "manifest_version": 2,
+  "name": "Batik",
+  "version": "1.0.0",
+  "description": "Tema bernuansa batik: cokelat soga dengan emas dan pola kawung yang tenang untuk jendela dan tab baru.",
+  "author": "Alih Aksara Jawa",
+  "homepage_url": "https://alihaksarajawa.id/",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "batik-tema@alihaksarajawa.id",
+      "strict_min_version": "109.0"
+    }
+  },
+  "theme": {
+    "images": {
+      "theme_frame": "images/theme_frame.png",
+      "additional_backgrounds": [
+        "images/theme_ntp_background.png"
+      ]
+    },
+    "colors": {
+      "frame": "#3b2314",
+      "frame_inactive": "#4b3728",
+      "tab_background_text": "#f5e2b4",
+      "tab_text": "#2b1a0e",
+      "tab_selected": "#fbf3e2",
+      "tab_line": "#c8962e",
+      "toolbar": "#fbf3e2",
+      "toolbar_text": "#2b1a0e",
+      "bookmark_text": "#2b1a0e",
+      "icons": "#6b4226",
+      "icons_attention": "#c8962e",
+      "toolbar_field": "#fffaf0",
+      "toolbar_field_text": "#2b1a0e",
+      "toolbar_field_border": "#e2cfa6",
+      "toolbar_field_focus": "#ffffff",
+      "toolbar_field_text_focus": "#2b1a0e",
+      "toolbar_field_highlight": "#e8c168",
+      "toolbar_top_separator": "#c8962e",
+      "toolbar_bottom_separator": "#e2cfa6",
+      "ntp_background": "#2b1a0e",
+      "ntp_text": "#f5e2b4",
+      "popup": "#fffaf0",
+      "popup_text": "#2b1a0e",
+      "popup_border": "#e2cfa6",
+      "popup_highlight": "#e8c168",
+      "popup_highlight_text": "#2b1a0e",
+      "sidebar": "#fbf3e2",
+      "sidebar_text": "#2b1a0e",
+      "sidebar_border": "#e2cfa6"
+    },
+    "properties": {
+      "additional_backgrounds_alignment": [
+        "top"
+      ],
+      "additional_backgrounds_tiling": [
+        "repeat"
+      ]
+    }
+  }
+}

@@ -11,7 +11,8 @@ Panduan pemakaian dan penjelasan tiap tombol ada di halaman [Keyboard Aksara Jaw
 | Space Hugging Face | https://huggingface.co/spaces/iamnazzal/keyboard-aksara-jawa |
 | Image Docker (`amd64`, `arm64`) | `docker run --rm -p 8080:8080 iamnazzal/keyboard-aksara-jawa` |
 | Ekstensi Edge/Chrome dan Firefox | folder `extension/`, paket zip di `release/` |
-| Tema Chrome "Batik" | folder `theme/batik/` |
+| Aplikasi Android (Flutter) | folder `android-app/`; build: `cd android-app && flutter build apk --release` |
+| Tema Chrome dan Firefox "Batik" | folder `theme/batik/` dan `theme/batik-firefox/` |
 
 ## Struktur
 - `extension/src/` sumber popup (`popup.html/css/js`, `keys.js`, `fonts/`, `icons/`); `extension/manifest.{edge,firefox}.json`
