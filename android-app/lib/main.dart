@@ -168,7 +168,7 @@ class _HalamanUtamaState extends State<HalamanUtama> {
             onPressed: () => showAboutDialog(
               context: context,
               applicationName: 'Keyboard Aksara Jawa',
-              applicationVersion: '1.0.0',
+              applicationVersion: '1.0.1',
               applicationLegalese: 'Oleh Alih Aksara Jawa. Font Noto Sans Javanese (SIL OFL 1.1).',
               children: const [
                 SizedBox(height: 12),

@@ -1,4 +1,4 @@
-package id.alihaksarajawa.keyboard_aksara_jawa_app
+package id.alihaksarajawa.keyboard
 
 import io.flutter.embedding.android.FlutterActivity
 
