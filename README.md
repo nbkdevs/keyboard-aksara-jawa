@@ -13,6 +13,7 @@ Panduan pemakaian dan penjelasan tiap tombol ada di halaman [Keyboard Aksara Jaw
 | Ekstensi Edge/Chrome dan Firefox | folder `extension/`, paket zip di `release/` |
 | Aplikasi Android (Flutter) | folder `android-app/`; build: `cd android-app && flutter build apk --release` |
 | Tema Chrome dan Firefox "Batik" | folder `theme/batik/` dan `theme/batik-firefox/` |
+| Paket Dart `keyboard_aksara_jawa` (tata letak + utilitas, pub.dev) | folder `dart/`; https://pub.dev/packages/keyboard_aksara_jawa |
 
 ## Struktur
 - `extension/src/` sumber popup (`popup.html/css/js`, `keys.js`, `fonts/`, `icons/`); `extension/manifest.{edge,firefox}.json`
