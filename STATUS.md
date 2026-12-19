@@ -28,3 +28,8 @@ Hari 2–4 (14 Des 2026):
 - Paket Dart `keyboard_aksara_jawa` 1.0.0 (folder dart/): LIVE di pub.dev https://pub.dev/packages/keyboard_aksara_jawa (baris 42). README "mengetik Aksara Jawa" + homepage → /blog/keyboard-aksara-jawa/, rel="ugc" (Nofollow). dart analyze bersih, 22 tes lulus.
 - Edge Add-ons (baris 2): LIVE https://microsoftedge.microsoft.com/addons/detail/keyboard-aksara-jawa/gmbepbleocngenbjaahmppinnhlcjana . "privacy policy" → /kebijakan-privasi/ (noopener noreferrer, Dofollow); nama pengembang "NBK Apps" → /blog/keyboard-aksara-jawa/ tanpa rel (Dofollow).
 - Amazon 1.0.1 (perbaikan crash): masih belum diunggah; konsol Amazon perlu kata sandi Nazzal.
+
+## 19 Des 2026 (Sabtu, Hari 8)
+- Bitbucket mirror nbkdevs/keyboard-aksara-jawa (baris 48): belum dibuat, butuh peramban (impor dari GitHub, lalu ganti README hanya di Bitbucket dengan day8/mirrors/bitbucket/README.md: "papan tombol Jawa" → /blog/keyboard-aksara-jawa/). Kit: ../day8/bitbucket.md.
+- Peerlist proyek 'Keyboard Aksara Jawa' (baris 50): belum dibuat, butuh peramban. Teks + grafis: ../day8/peerlist.md, ../day8/peerlist/. Website = beranda (URL polos).
+- Amazon 1.0.1: masih belum diunggah (konsol Amazon perlu kata sandi Nazzal); aplikasi belum tampil publik di pasar yang dicek.
