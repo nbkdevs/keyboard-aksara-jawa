@@ -1,0 +1,22 @@
+# Keyboard Aksara Jawa
+
+> Papan tombol virtual Aksara Jawa (Unicode U+A980–U+A9DF) berbahasa Indonesia: ketuk tombol untuk menyusun teks, lalu salin. Tersedia sebagai ekstensi peramban (Edge/Chrome dan Firefox), situs statis, Space Hugging Face, image Docker, aplikasi Android, dan paket Dart `keyboard_aksara_jawa`. Berjalan offline, tanpa izin khusus, dan tanpa pelacakan. Hasil berupa saran; periksa kembali untuk keperluan penting.
+
+Keyboard Aksara Jawa memuat 20 aksara nglegena dalam urutan Hanacaraka, aksara murda, mahaprana, rekan, dan swara, sandhangan (wulu, suku, pepet, taling, taling tarung, tarung, cecak, layar, wignyan, panyangga, cakra, keret, pengkal, pangkon), mode pasangan, angka Jawa 0–9, dan tanda baca tradisional. Font Noto Sans Javanese sudah disertakan sehingga aksara tampil benar tanpa memasang font.
+
+## Dokumentasi
+
+- [README repositori](https://github.com/nbkdevs/keyboard-aksara-jawa/blob/master/README.md): bentuk yang tersedia, struktur folder, dan cara pengujian
+- [Paket Dart keyboard_aksara_jawa](https://pub.dev/packages/keyboard_aksara_jawa): tata letak papan tombol dan utilitas sisip, mode pasangan, serta hapus gugus aksara
+- [Space Hugging Face](https://huggingface.co/spaces/iamnazzal/keyboard-aksara-jawa): versi web papan tombol
+- [Image Docker](https://hub.docker.com/r/iamnazzal/keyboard-aksara-jawa): `docker run --rm -p 8080:8080 iamnazzal/keyboard-aksara-jawa`
+
+## Panduan
+
+- [Keyboard Aksara Jawa](https://alihaksarajawa.id/blog/keyboard-aksara-jawa/): panduan pemakaian dan penjelasan tiap tombol papan tombol Aksara Jawa
+
+## Catatan
+
+- Hasil berupa teks Unicode blok Javanese (U+A980–U+A9DF).
+- Tampilan akhir bergantung pada font dan aplikasi tujuan.
+- Lisensi MIT. Dibuat oleh Alih Aksara Jawa. Kontak: nbkdevs@gmail.com.

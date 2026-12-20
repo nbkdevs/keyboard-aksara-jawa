@@ -1,0 +1,10 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "Keyboard Aksara Jawa",
+  "description": "Papan tombol virtual Aksara Jawa (Unicode U+A980–U+A9DF) berbahasa Indonesia: ketuk tombol untuk menyusun teks, lalu salin. Tersedia sebagai ekstensi peramban, web statis, Space Hugging Face, image Docker, aplikasi Android, dan paket Dart.",
+  "excludeFiles": ["STATUS.md", "BRAND.md"],
+  "rules": [
+    "Hasil papan tombol berupa teks Unicode blok Javanese U+A980–U+A9DF.",
+    "Hasil adalah saran; periksa kembali untuk keperluan penting."
+  ]
+}
