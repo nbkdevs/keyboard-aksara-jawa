@@ -9,7 +9,7 @@ Panduan pemakaian dan penjelasan tiap tombol ada di halaman [Keyboard Aksara Jaw
 |---|---|
 | Web statis (juga alihkan Latin ke aksara) | folder `web/`, buka `web/index.html` atau jalankan server statis apa pun |
 | Space Hugging Face | https://huggingface.co/spaces/iamnazzal/keyboard-aksara-jawa |
-| Image Docker (`amd64`, `arm64`) | `docker run --rm -p 8080:8080 iamnazzal/keyboard-aksara-jawa` |
+| Image Docker (`amd64`, `arm64`) | [Docker Hub](https://hub.docker.com/r/iamnazzal/keyboard-aksara-jawa): `docker run --rm -p 8080:8080 iamnazzal/keyboard-aksara-jawa` |
 | Ekstensi Edge/Chrome dan Firefox | folder `extension/`, paket zip di `release/` |
 | Aplikasi Android (Flutter) | folder `android-app/`; build: `cd android-app && flutter build apk --release` |
 | Tema Chrome dan Firefox "Batik" | folder `theme/batik/` dan `theme/batik-firefox/` |
